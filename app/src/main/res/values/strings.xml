@@ -1,3 +1,25 @@
 <resources>
     <string name="app_name">Sample_Project_Jetpack_Compose</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Profile</string>
+
+    <string name="home_title">Weather</string>
+    <string name="home_empty_state">No cached weather yet. Tap refresh to load the mock forecast.</string>
+    <string name="home_timezone">Time zone: %1$s</string>
+    <string name="home_daily_heading">Next day snapshot</string>
+    <string name="home_daily_range">Low / high: %1$s · %2$s</string>
+
+    <string name="notifications_title">Notifications</string>
+
+    <string name="profile_title">Profile</string>
+    <string name="profile_weather_icon_heading">Current condition icon</string>
+    <string name="profile_city_heading">City label</string>
+    <string name="profile_city_label">Label shown on Home</string>
+    <string name="profile_save_city">Save</string>
+    <string name="profile_use_celsius">Show temperatures in Celsius</string>
+
+    <string name="cd_refresh">Refresh weather</string>
+    <string name="cd_weather_icon">Weather condition icon</string>
 </resources>

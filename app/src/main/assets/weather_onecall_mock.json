@@ -1,0 +1,37 @@
+{
+  "lat": 33.44,
+  "lon": -94.04,
+  "timezone": "America/Chicago",
+  "timezone_offset": -18000,
+  "current": {
+    "dt": 1684929490,
+    "temp": 292.55,
+    "weather": [
+      {
+        "id": 803,
+        "main": "Clouds",
+        "description": "broken clouds",
+        "icon": "04d"
+      }
+    ]
+  },
+  "daily": [
+    {
+      "dt": 1684951200,
+      "summary": "Expect a day of partly cloudy with rain",
+      "temp": {
+        "day": 299.03,
+        "min": 290.69,
+        "max": 300.35
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10d"
+        }
+      ]
+    }
+  ]
+}
